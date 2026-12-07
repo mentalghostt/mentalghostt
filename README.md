@@ -1,16 +1,34 @@
-## Hi there 👋
+Привет, я Иван Горячев - Fullstack Engineer (React / TypeScript / Python / PHP) & AI Automation Developer
 
-<!--
-**mentalghostt/mentalghostt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Проектирую и разрабатываю масштабируемые веб-сервисы, высоконагруженные парсеры и AI-пайплайны, которые автоматизируют рутинные бизнес-процессы.
+---------------------------------------------
+Ключевой коммерческий опыт:
 
-Here are some ideas to get you started:
+Bervel AI System — AI-платформа автоматизации тендерного отдела и пресейла
+Спроектировал с нуля систему подбора тендеров (интеграция с API Контур.Закупки) под реальные остатки 1С и производственные мощности завода.
+Реализовал многоэтапную квалификацию входящих заявок через LLM (OpenAI / Grok API) со структурированным выводом данных, исключив ручную сверку менеджерами.
+Стек: Python FastAPI TypeScript React Tailwind CSS Docker OpenAI/Grok API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+EcoStandard Group — Реинжиниринг и миграция высоконагруженного корпоративного портала
+Перенес портал (176 интерактивных страниц, ~2500 статей) на новую архитектуру с сохранением SEO-структуры и редиректов.
+Разработал новый фронтенд и кастомную бизнес-логику фильтрации, поиска и личных кабинетов.
+Стек: 1C-Bitrix PHP JavaScript Tailwind CSS MySQL
+---------------------------------------------
+Cтек
+
+Frontend: TypeScript, JavaScript (ES6+), React, Next.js, HTML5, CSS3, Tailwind CSS, Figma
+Backend & DB: Python, FastAPI, Node.js, PHP, PostgreSQL, MySQL, Redis, REST API
+AI & Automation: Интеграция LLM (OpenAI API, Grok API), проектирование AI-пайплайнов.
+CMS & DevOps: 1C-Bitrix, Docker, Git, Linux.
+---------------------------------------------
+Pet-проекты:
+
+Event Horizon Bot — Мультивалютный торговый бот и скринер в реальном времени. Отслеживает ценовые дельты более чем по 100 криптобиржам и автоматически исполняет ордера по заданным риск-параметрам.
+HEARS (AR Ecosystem) — Система дополненной реальности, объединяющая смартфон, шлем Oculus Quest 3S и тепловизор Thermal Master в единую экосистему с трансляцией видеопотока и наложением навигации в AR-пространстве.
+---------------------------------------------
+Cвязь:
+
+Telegram: @mentalghostt (предпочтительный способ связи)
+Email: ivan.goryachev67@gmail.com
+Phone: +79303025940
+Geo: Moscow (готов к удаленной работе и гибриду)
